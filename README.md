@@ -1,0 +1,1 @@
+This is a simple project to get familiar with basic rust syntax
